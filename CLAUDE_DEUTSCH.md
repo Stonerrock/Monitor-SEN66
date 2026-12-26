@@ -1,6 +1,6 @@
 # Monitor SEN66 — Notizen für die Arbeit in diesem Repository
 
-Luftqualitätsmonitor: Waveshare ESP32-S3-Touch-AMOLED-1.75 (466×466 rund, CO5300 + CST9217) + Sensirion SEN66, mit MQTT-Autodiscovery für Home Assistant. ESP-IDF 5.5 + LVGL 9. Siehe [README_DEUTSCH.md](README_DEUTSCH.md) für die Nutzung.
+Luftqualitätsmonitor: Waveshare ESP32-S3-Touch-AMOLED-1.75 (466×466 rund, CO5300 + CST9217) + Sensirion SEN66, mit MQTT-Autodiscovery für Home Assistant. ESP-IDF 5.5 + LVGL 9. Siehe [README.md](README.md) für die Nutzung.
 
 Es gibt den Skill `esp32-desk-gadget` mit dem Hardware-Spickzettel dieses Boards und den LVGL-Performance-Erkenntnissen: **vor dem Bearbeiten von Display, Touch, PMU, RTC oder Audio konsultieren** und neue Erkenntnisse ergänzen.
 
