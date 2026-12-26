@@ -57,10 +57,12 @@ Dieses Dokument fasst alle Änderungen, Fehlerbehebungen und Optimierungen zusam
 
 ---
 
-## 3. Vollständige deutsche Dokumentation
+## 3. Dokumentation
 
-### 3.1 `README_DEUTSCH.md`
-- Die gesamte Dokumentation wurde als eigenständige Datei **`README_DEUTSCH.md`** ins Deutsche übersetzt:
+### 3.1 Dreisprachige `README.md` (Deutsch / Englisch / Spanisch)
+- Die frühere separate `README_DEUTSCH.md` und die spanische Original-README wurden zu einer einzigen, aktualisierten **`README.md`** mit vollständigen Abschnitten auf **Deutsch, Englisch und Spanisch** zusammengeführt (Stand Firmware 1.7.2).
+- Veraltete Hilfsdateien (`Kurzbeschreibung-Branches.md`, `ki_dimming.md`, `ANWEISUNG_FUER_KI_ANPASSUNGEN.md`, `CLAUDE_DEUTSCH.md`, `docs/MAKERWORLD.md`, `docs/makerworld-en.md`) wurden entfernt.
+- Inhalte der README:
   - Hardwareliste, Teile, Bezugsquellen und Hinweise
   - Exakte Pin-Verkabelungstabelle (SEN66 ↔ Erweiterungsleiste) inklusive I2C-Besonderheiten (Bus-Trennung wegen Adresskollision mit IMU `0x6B`)
   - Kompilierung mit ESP-IDF, Flashen, Ersteinrichtung über Captive Portal
